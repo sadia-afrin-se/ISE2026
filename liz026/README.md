@@ -45,17 +45,19 @@ medical records, prescriptions and bills. Built with Python, Flask and SQLite.
    pip install -r requirements.txt
    ```
 
-4. Create an admin account. This also creates an empty database:
-
-   ```bash
-   python create_admin.py
-   ```
-
-5. Start the app, then open http://127.0.0.1:5000 in a browser:
+4. Start the app, then open http://127.0.0.1:5000 in a browser:
 
    ```bash
    python app.py
    ```
+
+5. Log in with the demo admin account:
+
+   - Username: `admin`
+   - Password: `demo12345`
+
+The included database, `instance/hospital.db`, contains demo data. To start with
+an empty database instead, delete that file and run `python create_admin.py`.
 
 ## Project structure
 
@@ -66,6 +68,7 @@ liz026/
 ├── models.py           Database tables
 ├── routes/             One file per module (patients, doctors, billing, ...)
 ├── templates/          HTML pages
+├── instance/           SQLite demo database and earlier versions of it
 ├── create_admin.py     Creates an admin account
 ├── reset_admin.py      Resets an admin password
 ├── check_login.py      Checks an admin username and password
