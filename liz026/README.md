@@ -1,8 +1,5 @@
 # Hospital Management System
 
-<div align="center">
-  <img src="./static/hospital-logo.png" width="180">
-</div>
 
 
 
