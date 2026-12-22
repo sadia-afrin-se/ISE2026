@@ -2,7 +2,7 @@
 
 
 <div align="center">
-  <img src="./static/hospital-logo.png" width="180">
+  <img src="./static/hospital%20png.png" width="180">
 </div>
 
 
