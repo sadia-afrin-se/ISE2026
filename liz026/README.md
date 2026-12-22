@@ -2,15 +2,17 @@
 
 
 <div align="center">
-  <img src="./static/images/hospital-logo.png"
+  <img src="./static/hospital-logo.png"
        alt="Hospital Logo"
-       width="130">
+       width="150">
 
   <h1>Hospital Management System</h1>
 
   <p>Web-Based Hospital Management System</p>
-  <p>Developed using Flask, HTML, CSS and SQLite</p>
+  <p>Built with Flask, HTML, CSS and SQLite</p>
 </div>
+
+
 
 
 ## Features
