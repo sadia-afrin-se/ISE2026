@@ -67,17 +67,40 @@ The included database, `instance/hospital.db`, contains the project's sample dat
 ## Project structure
 
 ```text
+## Project Structure
+
+```text
 liz026/
-├── app.py              Starts the app and registers the modules
-├── extensions.py       Database and login setup
-├── models.py           Database tables
-├── routes/             One file per module (patients, doctors, billing, ...)
-├── templates/          HTML pages
-├── instance/           SQLite database and earlier versions of it
-├── create_admin.py     Creates an admin account
-├── reset_admin.py      Resets an admin password
-├── check_login.py      Checks an admin username and password
-└── requirements.txt    Python dependencies
+│
+├── app.py                  # Main Flask application
+├── extensions.py           # Database and login configuration
+├── models.py               # SQLAlchemy database models
+│
+├── routes/                 # Application route modules
+│
+├── templates/              # HTML templates
+│
+├── static/
+│   ├── css/
+│   │   └── style.css       # Custom CSS styles
+│   │
+│   ├── js/
+│   │   └── script.js      # JavaScript functionality
+│   │
+│   └── hospital png.png   # Hospital logo
+│
+├── instance/
+│   └── hospital.db        # SQLite database
+│
+├── create_admin.py         # Creates an administrator account
+├── reset_admin.py          # Resets administrator password
+├── check_login.py          # Checks administrator login
+│
+├── requirements.txt        # Python dependencies
+├── .gitignore
+└── README.md
+```
+
 ```
 
 ## Known limitations
