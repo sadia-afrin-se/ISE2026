@@ -1,6 +1,10 @@
 # Hospital Management System
 
-A web application for managing a hospital's patients, doctors, appointments,
+<div align="center">
+  <img src="static/images/hospital-logo.png" width="180">
+  <h1>Hospital Management System</h1>
+  <p>Web-Based Hospital Management System using Flask, HTML, CSS and SQLite</p>
+</div>A web application for managing a hospital's patients, doctors, appointments,
 medical records, prescriptions and bills. Built with Python, Flask and SQLite.
 
 ## Features
