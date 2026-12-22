@@ -1,16 +1,9 @@
 # Hospital Management System
 
-
 <div align="center">
-  <img src="./static/hospital-logo.png"
-       alt="Hospital Logo"
-       width="150">
-
-  <h1>Hospital Management System</h1>
-
-  <p>Web-Based Hospital Management System</p>
-  <p>Built with Flask, HTML, CSS and SQLite</p>
+  <img src="./static/hospital-logo.png" width="180">
 </div>
+
 
 
 
